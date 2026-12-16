@@ -1,0 +1,5 @@
+*.json
+/.qt
+build/
+*.md
+example_ui.png

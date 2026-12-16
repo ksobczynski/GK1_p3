@@ -1,0 +1,5 @@
+/Users/kosteks/Studia/Semestr 5/Grafika Komputerowa I/GK1_p3/CMakeFiles/p3.dir
+/Users/kosteks/Studia/Semestr 5/Grafika Komputerowa I/GK1_p3/CMakeFiles/edit_cache.dir
+/Users/kosteks/Studia/Semestr 5/Grafika Komputerowa I/GK1_p3/CMakeFiles/rebuild_cache.dir
+/Users/kosteks/Studia/Semestr 5/Grafika Komputerowa I/GK1_p3/CMakeFiles/p3_autogen_timestamp_deps.dir
+/Users/kosteks/Studia/Semestr 5/Grafika Komputerowa I/GK1_p3/CMakeFiles/p3_autogen.dir
